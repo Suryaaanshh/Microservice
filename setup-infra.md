@@ -74,11 +74,11 @@ eksctl utils associate-iam-oidc-provider \
 eksctl create nodegroup --cluster=EKS-1 \
                        --region=ap-south-1 \
                        --name=node2 \
-                       --node-type=t3.medium \
+                       --node-type=m7i-flex.large \
                        --nodes=3 \
                        --nodes-min=2 \
                        --nodes-max=4 \
-                       --node-volume-size=20 \
+                       --node-volume-size=25 \
                        --ssh-access \
                        --ssh-public-key=DevOps \
                        --managed \
