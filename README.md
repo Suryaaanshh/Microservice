@@ -1,9 +1,9 @@
 # Automated CI/CD Deployment of E-Commerce Microservices on Kubernetes
 
-![Kubernetes](https://shields.io)
-![Jenkins](https://shields.io)
-![Docker](https://shields.io)
-![gRPC](https://shields.io)
+![Kubernetes]
+![Jenkins]
+![Docker]
+![gRPC]
 
 An end-to-end DevOps project demonstrating the automated deployment and orchestration of a **12-service cloud-native e-commerce application** on Kubernetes using **Jenkins** and **Docker**.
 
